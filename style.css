@@ -1,0 +1,135 @@
+/* =========================================
+   Reset Dasar & Tipografi
+   ========================================= */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0066ff;
+    color: #333;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Bayangan lembut */
+}
+
+.title {
+    text-align: center;
+    color: #1a1a1a;
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f0f2f5;
+    padding-bottom: 15px;
+}
+
+.form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    flex: 1 1 200px; /* Fleksibel membagi ruang secara adil */
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.input-group input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #0066cc; 
+    box-shadow: 0 0 5px rgba(0, 102, 204, 0.2);
+}
+
+#btn-analisis {
+    width: 100%;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: background-color 0.3s;
+}
+
+#btn-analisis:hover {
+    background-color: #0052a3; /* Warna sedikit lebih gelap saat di-hover */
+}
+
+#hasil-teks {
+    background-color: #e6f2ff;
+    color: #004080;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 25px;
+    border: 1px solid #b3d9ff;
+    display: none; /* Disembunyikan sebelum ada hasil */
+}
+
+.chart-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch; /* Memastikan semua kartu tingginya sama */
+}
+
+.chart-card {
+    flex: 1 1 30%; /* Berjejer 3 ke samping di layar lebar */
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-card h4 {
+    text-align: center;
+    margin-top: 0;
+    color: #444;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Kunci agar grafik tidak gepeng (Penting!) */
+.canvas-wrapper {
+    position: relative;
+    flex-grow: 1; /* Memaksa wrapper mengisi sisa ruang tinggi di dalam kartu */
+    min-height: 280px; /* Batas tinggi agar seragam */
+    width: 100%;
+}
+
+@media (max-width: 850px) {
+    .chart-card {
+        flex: 1 1 100%; /* Turun ke bawah 1 per 1 jika layar sempit */
+    }
+}
